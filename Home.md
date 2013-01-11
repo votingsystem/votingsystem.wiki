@@ -9,4 +9,5 @@ Diagrama del sistema:
 
 ## Actores del sistema
 [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso)
+
 [Centro de Control](https://github.com/jgzornoza/SistemaVotacion/wiki/Centro-de-Control)
