@@ -6,3 +6,7 @@ Diagrama del sistema:
 ![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)
 	
 [Aplicación prototipo](http://sistemavotacioncontrolacceso.cloudfoundry.com/)
+
+## Actores del sistema
+[Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso)
+[Centro de Control](https://github.com/jgzornoza/SistemaVotacion/wiki/Centro-de-Control)
