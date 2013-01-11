@@ -1,4 +1,4 @@
-Para configurar una nueva base de datos hay que modificar el archivo [DataSource.groovy](https://github.com/jgzornoza/SistemaVotacionCentroControl/blob/master/grails-app/conf/DataSource.groovy) según la [documentación de Grails, el framework empleado en el desarrollo,](http://grails.org/doc/latest/guide/conf.html#dataSource) y construir la aplicación.
+Para configurar una nueva base de datos hay que modificar el archivo [DataSource.groovy](https://github.com/jgzornoza/SistemaVotacion/blob/master/grails-app/conf/DataSource.groovy) según la [documentación de Grails, el framework empleado en el desarrollo,](http://grails.org/doc/latest/guide/conf.html#dataSource) y construir la aplicación.
 
 
 ## Configuración de PostgreSQL

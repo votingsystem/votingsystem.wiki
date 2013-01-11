@@ -1,5 +1,5 @@
 ## Obtener Almacén de Claves usando OpenSSL.
-Para poder firmar [Recibos](https://github.com/jgzornoza/SistemaVotacionClientePublicacion/wiki/Recibo-de-Voto) la aplicación necesita un [Almacén de Claves JKS](http://en.wikipedia.org/wiki/Keystore) protegido con la misma contraseña utilizada en la generación de [CSR (Certificate Signing Request)](http://en.wikipedia.org/wiki/Certificate_signing_request) del certificado empleado para la firma, está hecho así para no tener que jugar con dos contraseñas en los archivos de configuración.
+Para poder firmar [Recibos](https://github.com/jgzornoza/SistemaVotacion/wiki/Recibo-de-Voto) la aplicación necesita un [Almacén de Claves JKS](http://en.wikipedia.org/wiki/Keystore) protegido con la misma contraseña utilizada en la generación de [CSR (Certificate Signing Request)](http://en.wikipedia.org/wiki/Certificate_signing_request) del certificado empleado para la firma, está hecho así para no tener que jugar con dos contraseñas en los archivos de configuración.
 
 El procedimiento necesario para obtener el **Almacén de Claves JKS** variará ligeramente en función de la **Autoridad Certificadora** elegida pero se diferenciará poco de la siguiente secuencia de pasos:
 
