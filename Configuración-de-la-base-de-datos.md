@@ -23,12 +23,12 @@ Una vez modificados los ficheros de configuración se pueden cargar los cambios 
 
           $ sudo su
           # su postgres
-          > createuser -P UsuarioVotacion
-          > createdb SistemaVotacionControlAcceso
-          > psql SistemaVotacionControlAcceso
-          SistemaVotacionControlAcceso=# ALTER ROLE UsuarioVotacion WITH PASSWORD 'UsuarioVotacion' \g
-          SistemaVotacionControlAcceso=# \q
-          > createdb SistemaVotacionCentroControl
-          > psql SistemaVotacionCentroControl
-          SistemaVotacionCentroControl=# ALTER ROLE UsuarioVotacion WITH PASSWORD 'UsuarioVotacion' \g
-          SistemaVotacionCentroControl=# \q
+          > createuser -P userVS
+          > createdb AccessControl
+          > psql AccessControl
+          AccessControl=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
+          AccessControl=# \q
+          > createdb ControlCenter
+          > psql ControlCenter
+          ControlCenter=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
+          ControlCenter=# \q
