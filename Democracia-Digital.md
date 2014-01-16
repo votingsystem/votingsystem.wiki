@@ -10,7 +10,7 @@ Fórmula de fácil replicación que busca refundar el sistema **yendo por los ca
 * Entrar en todos los foros democráticos de interés general.
 * Crear la figura jurídica del **diputado digital** (sin persona física asociada). El valor del voto del diputado digital procederá del sistema de votación
 * Conseguir **automatizar el proceso de toma de decisiones**, es decir, conseguir que no sea necesaria la presencia de representantes físicos en los foros a los que se acceda.
-* Generar las condiciones de transparencia que permitan crear una **asignación semanal a todos los ciudadanos mayores de 18 años**. Las asignaciones consistirán en tickets electrónicos gestionados por la aplicación de **Tickets** que tendrán asignado un valor monetario. 
+* Generar las condiciones de transparencia que permitan crear una **asignación semanal a todos los ciudadanos mayores de 18 años**. Las asignaciones consistirán en tickets electrónicos que tendrán asignado un valor monetario y que estarán gestionados por la aplicación de **Tickets**. 
 * Facilitar las herramientas y condiciones de trabajo que necesiten los mejores especialistas en cada área del estado para crear el modelo de datos que garantice la buena gestión y transparencia del estado y que permita determinar las asignaciones que irán semanalmente a cada usuario **garantizando que no se incremente la deuda**.
 
 ## Reglas
