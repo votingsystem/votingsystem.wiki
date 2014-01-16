@@ -2,7 +2,7 @@ _Ningún hombre es lo bastante bueno para gobernar a otro sin su consentimiento.
    _Abraham Lincoln_
 
 
-Fórmula de fácil replicación que busca refundar el sistema **yendo por los canales establecidos**
+Fórmula de fácil replicación que busca refundar el sistema **utilizando los canales establecidos**
 
 ## Objetivos
 * Añadir transparencia y democracia en todos los foros a los que consiga acceder la organización.
