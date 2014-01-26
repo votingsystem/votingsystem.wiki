@@ -18,5 +18,5 @@ El **recibo de lote de Tickets** consiste en un archivo en formato JSON en el qu
           "IBAN":"Código IBAN asociado al receptor del lote",
           "currency":"Euro"
           "amount":"Importe total del lote"
-          "tickets":Array de recibos de Tickets)
+          "tickets":Array de recibos de Tickets
           }
