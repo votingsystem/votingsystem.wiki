@@ -3,6 +3,7 @@ Los **Tickets** consisten en un archivo en formato [S\MIME](http://en.wikipedia.
 El [sello de tiempo](http://es.wikipedia.org/wiki/Sellado_de_tiempo) sirve para que en caso de que aparezcan varios documentos firmados con el mismo certificado anónimo cuente sólo el que tiene el **sello de tiempo mas antiguo**. 
 
 En el documento firmado que representa el **Ticket** figuran los siguientes datos:
+
           {
           "receptor":"Nombre del receptor del lote",
           "subject":"Asunto de la transacción",
