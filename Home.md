@@ -9,6 +9,16 @@ Diagrama del sistema:
 	
 [Aplicación prototipo](http://sistemavotacioncontrolacceso.cloudfoundry.com/)
 
+## Garantías del sistema
+Sistema mucho mas seguro que el voto por correo e incluso el voto tradicional (es más fácil cambiar una urna o una saca que los recibos firmados electrónicamente). 
+
+* Al ir las solicitudesde voto  firmadas con el DNI electrónico, imposibilita el voto duplicado
+* Al publicar en tiempo real recibos firmados del voto es posible garantizar que el voto ha sido contabilizado
+* Al ir los votos firmados con certificados anónimos es imposible alterar el valor de los mismos
+* Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
+* Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto corresponde al usuario que lo firmó.
+* Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan?
+
 ## Actores del sistema
 [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso)
 
