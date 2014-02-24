@@ -6,8 +6,6 @@ El procedimiento queda legitimado al recibir confirmaciones firmadas con [firmas
 
 Diagrama del sistema:
 ![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)
-	
-[Aplicación prototipo](http://sistemavotacioncontrolacceso.cloudfoundry.com/)
 
 ## Garantías del sistema
 Sistema mucho mas seguro que el voto por correo e incluso el voto tradicional (es más fácil cambiar una urna o una saca que los recibos firmados electrónicamente). 
