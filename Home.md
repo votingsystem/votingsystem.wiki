@@ -10,12 +10,12 @@ Diagrama del sistema:
 ## Garantías del sistema
 Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente). 
 
-* Al ir las solicitudes de voto  firmadas con el DNI electrónico imposibilita el voto duplicado
-* Al publicar en tiempo real los recibos de los votos firmados por el **Control de Acceso** y el **Centro de Control** se tiene la seguridad de que el voto ha sido contabilizado
-* Al ir los votos firmados con **certificados anónimos** es imposible alterar el valor de los mismos
-* Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
-* Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto está firmado con el mismo **certificado anónimo** que el usuario solicitó.
-* Facilita las auditorías externas en tiempo real con herramientas propias para detener o invalidar una votación en caso de irregularidades. 
+* Solicitudes de voto firmadas con el DNI electrónico que imposibilitan el voto duplicado
+* Recibos de los votos firmados por el **Control de Acceso** y el **Centro de Control** publicados en tiempo real que garantizan que el voto ha sido contabilizado
+* Votos firmados con **certificados anónimos** solicitados por el usuario
+* Comunicaciones cifradas y firmadas que hacen imposible alterar el valor de las mismas 
+* Mecanismos de **hash** y **certificados anónimos** que garantizan el anonimato del voto y que el voto está firmado con el **certificado anónimo** que el usuario solicitó.
+* Interfaces REST que facilita auditorías externas en tiempo real con herramientas propias para poder detener o invalidar una votación en caso de irregularidades. 
 * Protocolos abiertos y públicos que facilitan que el usuario elija el cliente de voto que más garantías le ofrezca.
 * Implantación justificada simplemente por los ahorros que produciría.
 * Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan siendo como es una mejora en seguridad y un ahorro de tiempo y dinero?
