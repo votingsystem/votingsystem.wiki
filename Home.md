@@ -10,7 +10,7 @@ Diagrama del sistema:
 ## Garantías del sistema
 Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente). 
 
-* Al ir las solicitudes de voto  firmadas con el DNI electrónico, imposibilita el voto duplicado
+* Al ir las solicitudes de voto  firmadas con el DNI electrónico imposibilita el voto duplicado
 * Al publicar en tiempo real recibos firmados del voto es posible garantizar que el voto ha sido contabilizado
 * Al ir los votos firmados con **certificados anónimos** es imposible alterar el valor de los mismos
 * Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
