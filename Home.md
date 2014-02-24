@@ -16,7 +16,7 @@ Sistema mucho mas seguro que el voto por correo e incluso el voto tradicional (e
 * Al publicar en tiempo real recibos firmados del voto es posible garantizar que el voto ha sido contabilizado
 * Al ir los votos firmados con **certificados anónimos** es imposible alterar el valor de los mismos
 * Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
-* Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto está firmado con el **certificado anónimo** que el usuario solicitó.
+* Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto está firmado con el mismo **certificado anónimo** que el usuario solicitó.
 * Facilita las auditorías externas en tiempo real con herramientas propias para detener o invalidar una votación en caso de irregularidades. 
 * Protocolos abiertos y públicos que facilitan que el usuario elija el cliente de voto que más garantías le ofrezca.
 * Implantación justificada simplemente por los ahorros que produciría.
