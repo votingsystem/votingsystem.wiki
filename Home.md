@@ -18,7 +18,7 @@ Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna
 * Facilita las auditorías externas en tiempo real con herramientas propias para detener o invalidar una votación en caso de irregularidades. 
 * Protocolos abiertos y públicos que facilitan que el usuario elija el cliente de voto que más garantías le ofrezca.
 * Implantación justificada simplemente por los ahorros que produciría.
-* Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan siendo como es un ahorro de tiempo y dinero?
+* Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan siendo como es una mejora en seguridad y un ahorro de tiempo y dinero?
 
 ## Actores del sistema
 [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso)
