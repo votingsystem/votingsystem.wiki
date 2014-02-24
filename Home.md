@@ -11,7 +11,7 @@ Diagrama del sistema:
 Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente). 
 
 * Al ir las solicitudes de voto  firmadas con el DNI electrónico imposibilita el voto duplicado
-* Al publicar en tiempo real los recibos de los votos firmados por el **Control de Acceso** y el **Centro de Control** es posible garantizar que el voto ha sido contabilizado
+* Al publicar en tiempo real los recibos de los votos firmados por el **Control de Acceso** y el **Centro de Control** se tiene la seguridad de que el voto ha sido contabilizado
 * Al ir los votos firmados con **certificados anónimos** es imposible alterar el valor de los mismos
 * Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
 * Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto está firmado con el mismo **certificado anónimo** que el usuario solicitó.
