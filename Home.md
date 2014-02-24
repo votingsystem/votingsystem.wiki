@@ -17,6 +17,7 @@ Sistema mucho mas seguro que el voto por correo e incluso el voto tradicional (e
 * Al ir los votos firmados con certificados anónimos es imposible alterar el valor de los mismos
 * Al ir las comunicaciones cifradas y firmadas es imposible alterar el valor de las mismas 
 * Con los mecanismos de **hash** y **certificados anónimos** se garantiza el anonimato del voto y que el voto corresponde al usuario que lo firmó.
+* Facilita las auditorías externas en tiempo real para detener o invalidar una votación en caso de irregularidades. 
 * Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan?
 
 ## Actores del sistema
