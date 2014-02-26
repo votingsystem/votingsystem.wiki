@@ -8,7 +8,7 @@ Diagrama del sistema:
 ![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)
 
 ## Garantías del sistema
-Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente). 
+Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente) y ofrece al votante la posibilidad de comprobar con todas las garantías que su voto figura en el resultado (con el voto tradicional nunca puedes tener la certeza total de que tu voto ha sido contabilizado).. 
 
 * Solicitudes de voto firmadas con el DNI electrónico que imposibilitan el voto duplicado
 * Recibos de los votos firmados por el **Control de Acceso** y el **Centro de Control** publicados en tiempo real que garantizan que el voto ha sido contabilizado
