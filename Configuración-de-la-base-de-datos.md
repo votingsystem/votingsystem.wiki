@@ -37,5 +37,10 @@ Una vez modificados los ficheros de configuración se pueden cargar los cambios 
 
           > createdb TimeStampServer
           > psql TimeStampServer
-          ControlCenter=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
-          ControlCenter=# \q
+          TimeStampServer=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
+          TimeStampServer=# \q
+
+          > createdb Vickets
+          > psql Vickets
+          Vickets=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
+          Vickets=# \q
