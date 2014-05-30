@@ -7,7 +7,7 @@ El **lote de Vickets** consiste en un archivo en formato JSON en el que figuran 
 
 ## Lote de recibos de Vickets
 Para cada documento firmado con un Vicket procesado corréctamente, el sistema crea un recibo que consiste en el documento firmado con el Vicket al que se le añade la firma del sistema.
-El **lote de recibos de Vickets** consiste en un archivo en formato JSON en el que figuran los recibos de todos los Vickets tratados correctamente al tratar un **lote de Vickets**. En el documento figuran
+El **lote de recibos de Vickets** consiste en un archivo en formato JSON en el que figuran los recibos de todos los Vickets tratados correctamente al tratar un **lote de Vickets**. 
 
           {
           "vicketReceipts":[... Array con los documentos SMIME de recibos de Vickets ...]
