@@ -18,14 +18,14 @@ Ese comando generará los archivos **SistemaVotacion.key** (clave privada) y **S
 
             keytool -importkeystore -srckeystore KeyStore.p12 -destkeystore KeyStore.jks -srcstoretype PKCS12 -deststoretype JKS -srcstorepass passwordKey -deststorepass passwordKey -srcalias ClavesSistemaVotacion -destalias ClavesSistemaVotacion -srckeypass passwordKey -destkeypass passwordKey -noprompt
 
-6. Copiar en el directorio _WEB-INF\cms\_ los archivos **cadenaCertificacion.pem** y **KeyStore.jks**.
+6. Copiar en el directorio _WEB-INF\votingsystem\_ los archivos **cadenaCertificacion.pem** y **KeyStore.jks**.
 
 7. Modificar el archivo _WEB-INF\classes\app-config.properties_ los siguientes parámetros:
 
-         SistemaVotacion.rutaAlmacenClaves=WEB-INF/cms/KeyStore.jks
-         SistemaVotacion.aliasClavesFirma=ClavesSistemaVotacion
-         SistemaVotacion.passwordClavesFirma=passwordKey
-         SistemaVotacion.rutaCadenaCertificacion=WEB-INF/cms/cadenaCertificacion.pem
+         vs.keyStorePath=WEB-INF/cms/KeyStore.jks
+         vs.signKeysAlias=ClavesSistemaVotacion
+         vs.signKeysPassword=passwordKey
+         vs.certChainPath=WEB-INF/cms/cadenaCertificacion.pem
 
 ## Consejos varios
 
