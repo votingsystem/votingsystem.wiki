@@ -22,10 +22,10 @@ Ese comando generará los archivos **SistemaVotacion.key** (clave privada) y **S
 
 7. Modificar el archivo _WEB-INF\classes\app-config.properties_ los siguientes parámetros:
 
-         vs.keyStorePath=WEB-INF/cms/KeyStore.jks
-         vs.signKeysAlias=ClavesSistemaVotacion
-         vs.signKeysPassword=passwordKey
-         vs.certChainPath=WEB-INF/cms/cadenaCertificacion.pem
+         vs.keyStorePath='WEB-INF/cms/KeyStore.jks'
+         vs.signKeysAlias='ClavesSistemaVotacion'
+         vs.signKeysPassword='passwordKey'
+         vs.certChainPath='WEB-INF/cms/cadenaCertificacion.pem'
 
 ## Consejos varios
 
