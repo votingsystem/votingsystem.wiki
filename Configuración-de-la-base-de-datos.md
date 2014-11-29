@@ -40,7 +40,7 @@ Una vez modificados los ficheros de configuración se pueden cargar los cambios 
           TimeStampServer=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
           TimeStampServer=# \q
 
-          > createdb Vickets
-          > psql Vickets
+          > createdb Cooins
+          > psql Cooins
           Vickets=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
           Vickets=# \q
