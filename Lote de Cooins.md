@@ -1,4 +1,4 @@
-En una transacción monetaria puede emplearse uno o mas Vickets para llegar a la cantidad deseada. Si se emplea mas de un Vicket la transacción se hace intercambiando un lote de documentos firmados con esos Vickets.
+En una transacción monetaria anónima pueden emplearse uno o mas Vickets para llegar a la cantidad deseada. Si se emplea mas de un Vicket la transacción se hace intercambiando un lote de documentos firmados con esos Vickets.
 El **lote de Vickets** consiste en un archivo en formato JSON en el que figuran todos los documentos firmados que componen la transacción.
 
           {
