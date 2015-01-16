@@ -4,17 +4,18 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 
 ```json
 { 
+"operation":"COOIN_SEND",
 "subject":"Transaction subject",
 "batchAmount":"1000",
 "currencyCode":"EUR",
 "toUserIBAN":"ES4678788989450000000002",
-"tagVS":"WILDTAG",
+"tag":"WILDTAG",
 "hashCertVS":"hash del cooin",
 "cooinBatchUUID":"UUID of the batch"
 }
 ```
 
-Si el valor de la suma de todos los cooins excede el valor total de la transacción, el lote incluye una solicitud de cooin para obtener el sobrante de la operación (de lo contrario el sobrante se ingresará en las cuentas del sistema).
+Si el valor de la suma de todos los cooins excede el valor total de la transacción, el lote incluye una **solicitud de cooin** para obtener el sobrante de la operación (de lo contrario el sobrante se ingresará en las cuentas del sistema).
 
 ```json
 {
