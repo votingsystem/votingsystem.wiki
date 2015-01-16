@@ -11,8 +11,9 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
 
 
 ```json
-{ "hashSolicitudAccesoBase64":"JnKlouZvmiPewSqgfxOqQ3ofzkMVCX",
-"eventoURL":"http://sistemavotacioncontrolacceso.cloudfoundry.com/evento?id=1"}
+{ "batchAmount":"1000",
+"currencyCode":"EUR",
+"cooinBatchUUID":"UUID of the batch"}
 ```
 
 ## recibo de lote de cooins
