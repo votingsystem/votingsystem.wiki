@@ -1,8 +1,7 @@
-En una transacción monetaria anónima pueden emplearse uno o mas Vickets para llegar a la cantidad deseada. Si se emplea mas de un Vicket la transacción se hace intercambiando un lote de documentos firmados con esos Vickets.
-El **lote de Vickets** consiste en un archivo en formato JSON en el que figuran todos los documentos firmados que componen la transacción.
+En una transacción monetaria anónima pueden emplearse uno o mas Cooins para llegar a la cantidad deseada. La transacción se hace intercambiando un **lote de Cooins**. El **lote de Cooins** consiste en un archivo en formato JSON en el que se incluyen los datos de la transacción firmados por todos los .
 
           {
-          "vickets":[... Array con los documentos SMIME firmados con los Vickets ...]
+          "cooins":[... Array con los documentos SMIME firmados con los Vickets ...]
           }
 
 ## Lote de recibos de Cooins
