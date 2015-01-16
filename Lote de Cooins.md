@@ -17,7 +17,7 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
 
 ```json
 {
-"cooins":["array de documentos SMIME codificados en Base64 y firmados con los cooins"]
+"cooins":["array de documentos SMIME codificados en Base64 y firmados con los cooins"],
 "csrCooin":"CSR para obtener un cooin de valor igual al sobrante de la operación"}
 }
 ```
