@@ -10,7 +10,7 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
           }
 
 
-```java
+```json
 { 
 "batchAmount":"1000",
 "currencyCode":"EUR",
