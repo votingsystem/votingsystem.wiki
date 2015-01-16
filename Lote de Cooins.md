@@ -9,6 +9,7 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 "currencyCode":"EUR",
 "toUserIBAN":"ES4678788989450000000002",
 "tagVS":"WILDTAG",
+"hashCertVS":"hash del cooin",
 "cooinBatchUUID":"UUID of the batch"
 }
 ```
