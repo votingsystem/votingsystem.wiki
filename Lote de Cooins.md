@@ -10,10 +10,12 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
           }
 
 
-```json
-{ "batchAmount":"1000",
+```
+{ 
+"batchAmount":"1000",
 "currencyCode":"EUR",
-"cooinBatchUUID":"UUID of the batch"}
+"cooinBatchUUID":"UUID of the batch"
+}
 ```
 
 ## recibo de lote de cooins
