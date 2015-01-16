@@ -2,7 +2,7 @@ En una transacción monetaria anónima pueden emplearse uno o mas cooins para ll
 
           {
           "cooins":[... Array con los documentos SMIME (codificados en Base64) firmados con los cooins ...]
-"csrCooin":{ ... CSR para obtener un cooin de valor igual al sobrante de la operación}
+          "csrCooin":{ ... CSR para obtener un cooin de valor igual al sobrante de la operación}
           }
 
 ## Lote de recibos de lote de cooins
