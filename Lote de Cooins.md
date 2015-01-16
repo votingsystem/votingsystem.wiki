@@ -14,7 +14,7 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 }
 ```
 
-Si el valor de la suma de todos los cooins excede el valor total de la transacción, el lote incluye una solicitud de cooin para obtener el sobrante de la operación.
+Si el valor de la suma de todos los cooins excede el valor total de la transacción, el lote incluye una solicitud de cooin para obtener el sobrante de la operación. De lo contrario el sobrante se ingresará en las cuentas del sistema.
 
 ```json
 {
