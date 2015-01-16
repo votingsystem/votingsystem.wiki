@@ -9,5 +9,12 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
           "csrCooin":{ ... CSR para obtener un cooin de valor igual al sobrante de la operación}
           }
 
+
+```json
+{ "hashSolicitudAccesoBase64":"JnKlouZvmiPewSqgfxOqQ3ofzkMVCX",
+
+"eventoURL":"http://sistemavotacioncontrolacceso.cloudfoundry.com/evento?id=1"}
+```
+
 ## recibo de lote de cooins
 Si la operación se completa correctamente el sistema responde con un recibo en el que figuran todos los datos de la transacción.
