@@ -12,8 +12,11 @@ Si el valor de la suma de todos los cooins excede el valor total de la transacci
 
 ```json
 { 
+"subject":"Transaction subject",
 "batchAmount":"1000",
 "currencyCode":"EUR",
+"toUserIBAN":"ES4678788989450000000002",
+"tagVS":"WILDTAG",
 "cooinBatchUUID":"UUID of the batch"
 }
 ```
