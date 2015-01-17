@@ -1,6 +1,6 @@
 En una **transacción monetaria anónima** pueden emplearse uno o mas cooins para llegar a la cantidad deseada. 
 
-La transacción se hace enviando al sistema un **lote de cooins**. El **lote de cooins** consiste en un archivo en formato JSON en el que se incluyen los datos de la transacción firmados por todos los cooins que se empleados en la misma. Ejemplo de datos firmados por un cooin:
+La transacción se hace enviando al sistema un **lote de cooins**. El **lote de cooins** consiste en un archivo en formato JSON en el que se incluyen los datos de la transacción firmados por todos los cooins empleados en la misma. Ejemplo de datos firmados por un cooin:
 
 ```json
 { 
