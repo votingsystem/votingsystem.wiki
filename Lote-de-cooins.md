@@ -5,14 +5,14 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 ```json
 { 
 "operation":"COOIN_SEND",
-"paymentOption":"one of 'ANONYMOUS_SIGNED_TRANSACTION', 'CASH_SEND'",
-"subject":"Transaction subject",
+"paymentOption":"una de 'ANONYMOUS_SIGNED_TRANSACTION', 'CASH_SEND'",
+"subject":"Asunto de la transacción",
 "batchAmount":"1000",
 "currencyCode":"EUR",
 "toUserIBAN":"ES4678788989450000000002",
 "tag":"WILDTAG",
 "hashCertVS":"hash del cooin",
-"batchUUID":"UUID of the batch"
+"batchUUID":"UUID del batch"
 }
 ```
 
