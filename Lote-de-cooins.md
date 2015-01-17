@@ -11,7 +11,7 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 "toUserIBAN":"ES4678788989450000000002",
 "tag":"WILDTAG",
 "hashCertVS":"hash del cooin",
-"cooinBatchUUID":"UUID of the batch"
+"batchUUID":"UUID of the batch"
 }
 ```
 
