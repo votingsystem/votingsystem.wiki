@@ -5,6 +5,7 @@ La transacción se hace enviando al sistema un **lote de cooins**. El **lote de 
 ```json
 { 
 "operation":"COOIN_SEND",
+"paymentOption":"one of 'ANONYMOUS_SIGNED_TRANSACTION', 'CASH_SEND'",
 "subject":"Transaction subject",
 "batchAmount":"1000",
 "currencyCode":"EUR",
