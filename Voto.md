@@ -1,8 +1,8 @@
 Un **voto** final válido es un archivo en formato [S\MIME](http://en.wikipedia.org/wiki/S/MIME) firmado por:
 
-* El **usuario** que vota. Para firmar preservando el anonimato el usuario utiliza un [certificado de voto](https://github.com/jgzornoza/SistemaVotacion/wiki/Certificado-de-voto) emitido por el [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso) en respuesta a la [solicitud de acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Solicitud-de-acceso) enviada por el **usuario**.
+* El **usuario** que vota. Para firmar preservando el anonimato el usuario utiliza un [certificado de voto](https://github.com/jgzornoza/SistemaVotacion/wiki/Certificado-de-voto) emitido por el [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) en respuesta a la [solicitud de acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Solicitud-de-acceso) enviada por el **usuario**.
 * El [Centro de Control](https://github.com/jgzornoza/SistemaVotacion/wiki/Centro-de-Control).
-* El [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso).
+* El [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter).
 
 Al terminar una **votación** se ponen a disposición pública todos los votos recibidos. Para que cualquiera pueda descargarlos y validarlos.
 

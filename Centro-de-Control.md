@@ -3,7 +3,7 @@ Servidor encargado de:
 * Validar los [Votos](https://github.com/jgzornoza/SistemaVotacion/wiki/Voto) enviados por el **Usuario**.
 * Proporcionar acceso a las copias de respaldo de los ficheros generados en una votación para facilitar el recuento de los resultados a terceros.
 
-El **Centro de control** es uno de los actores que interviene en el **Sistema de Votación**, el otro es el [Control de acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso).
+El **Centro de control** es uno de los actores que interviene en el **Sistema de Votación**, el otro es el [Control de acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter).
 
 Diagrama del sistema:
 ![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)

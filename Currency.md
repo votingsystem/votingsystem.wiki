@@ -12,6 +12,6 @@ En el documento firmado que representa el **Vicket** figuran los siguientes dato
           "amount":"Valor del Vicket"
           }
 
-## Recibo de Cooin
+## Recibo de Currency
 EL **recibo de Vicket** consiste en un  archivo en formato [S\MIME](http://en.wikipedia.org/wiki/S/MIME) **multifirma** en el que figuran las firmas del **certificado anónimo** del Vicket y del **servidor emisor**.
 El recibo sirve para que un usuario pueda comprobar que el destino de su dinero (Vicket) es el deseado y pueda rastrear donde acaba de verdad su dinero.

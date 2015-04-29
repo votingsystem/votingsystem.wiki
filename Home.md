@@ -21,6 +21,6 @@ Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna
 * Uso completamente voluntario, si quieres no lo usas, ¿pero qué razones puede haber para impedir que otros que quieran usarlo lo hagan siendo como es una mejora en seguridad y un ahorro de tiempo y dinero?
 
 ## Actores del sistema
-[Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso)
+[Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter)
 
 [Centro de Control](https://github.com/jgzornoza/SistemaVotacion/wiki/Centro-de-Control)

@@ -1,6 +1,6 @@
-Al arrancar el procedimiento de voto [el programa que ejecuta el usuario](https://github.com/jgzornoza/SistemaVotacion/wiki/Cliente-de-Voto) envía al [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso) dos archivos en la misma petición:
+Al arrancar el procedimiento de voto [el programa que ejecuta el usuario](https://github.com/jgzornoza/SistemaVotacion/wiki/Cliente-de-Voto) envía al [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) dos archivos en la misma petición:
 
-* Una [solicitud de certificación](http://en.wikipedia.org/wiki/Certificate_signing_request) para que el [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso) le proporcione el [certificado de voto](https://github.com/jgzornoza/SistemaVotacion/wiki/Certificado-de-voto) con el que se 
+* Una [solicitud de certificación](http://en.wikipedia.org/wiki/Certificate_signing_request) para que el [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) le proporcione el [certificado de voto](https://github.com/jgzornoza/SistemaVotacion/wiki/Certificado-de-voto) con el que se 
 firmará el voto. 
 * Un archivo en formato [S\MIME](http://en.wikipedia.org/wiki/S/MIME) firmado con el [DNI electrónico](http://www.dnielectronico.es/) con:
 

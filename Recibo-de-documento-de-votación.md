@@ -1,4 +1,4 @@
-Consiste en un documento JSON contenido en un archivo con formato [S\MIME](http://en.wikipedia.org/wiki/S/MIME ) firmado por el [Control de Acceso](https://github.com/jgzornoza/SistemaVotacion/wiki/Control-de-Acceso) que certifica que un determinado [Documento de Votación](https://github.com/jgzornoza/SistemaVotacion/wiki/Documento-de-votaci%C3%B3n) se ha publicado correctamente. En el documento JSON aparece:
+Consiste en un documento JSON contenido en un archivo con formato [S\MIME](http://en.wikipedia.org/wiki/S/MIME ) firmado por el [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) que certifica que un determinado [Documento de Votación](https://github.com/jgzornoza/SistemaVotacion/wiki/Documento-de-votaci%C3%B3n) se ha publicado correctamente. En el documento JSON aparece:
 
 * El identificador de votación.
 * Nombres, apellidos y NIF de la persona que envió la solicitud.
