@@ -1,5 +1,8 @@
 ## Obtener Almacén de Claves usando OpenSSL.
-Para poder firmar [Recibos](https://github.com/votingsystem/votingsystem/wiki/Recibo-de-Voto) la aplicación necesita un [Almacén de Claves JKS](http://en.wikipedia.org/wiki/Keystore) protegido con la misma contraseña utilizada en la generación de [CSR (Certificate Signing Request)](http://en.wikipedia.org/wiki/Certificate_signing_request) del certificado empleado para la firma, está hecho así para no tener que jugar con dos contraseñas en los archivos de configuración.
+Para poder firmar [Recibos](https://github.com/votingsystem/votingsystem/wiki/Recibo-de-Voto) la aplicación necesita un 
+[Almacén de Claves JKS](http://en.wikipedia.org/wiki/Keystore) protegido con la misma contraseña utilizada en la 
+generación de [CSR (Certificate Signing Request)](http://en.wikipedia.org/wiki/Certificate_signing_request) del 
+certificado empleado para en firma, está hecho así para no tener que jugar con dos contraseñas en los archivos de configuración.
 
 El procedimiento necesario para obtener el **Almacén de Claves JKS** variará ligeramente en función de la **Autoridad Certificadora** elegida pero se diferenciará poco de la siguiente secuencia de pasos:
 
@@ -18,14 +21,14 @@ Ese comando generará los archivos **SistemaVotacion.key** (clave privada) y **S
 
             keytool -importkeystore -srckeystore KeyStore.p12 -destkeystore KeyStore.jks -srcstoretype PKCS12 -deststoretype JKS -srcstorepass passwordKey -deststorepass passwordKey -srcalias ClavesSistemaVotacion -destalias ClavesSistemaVotacion -srckeypass passwordKey -destkeypass passwordKey -noprompt
 
-6. Copiar en el directorio _WEB-INF\votingsystem\_ los archivos **cadenaCertificacion.pem** y **KeyStore.jks**.
+6. Copiar en el directorio _src/main/resources_ el archivo **KeyStore.jks**.
 
-7. Modificar el archivo _WEB-INF\classes\app-config.properties_ los siguientes parámetros:
+7. Modificar el archivo _src/main/resources/KeyStore.properties_ conforme a los datos del almacén creado, en el caso del control de acceso sería:
 
-         vs.keyStorePath='WEB-INF/cms/KeyStore.jks'
-         vs.signKeysAlias='ClavesSistemaVotacion'
-         vs.signKeysPassword='passwordKey'
-         vs.certChainPath='WEB-INF/cms/cadenaCertificacion.pem'
+         vs.keyStoreFile=AccessControl.jks
+         vs.certDN=CN=Voting System Access Control, SERIALNUMBER=50000000R
+         vs.signKeyAlias=AccessControlKeys
+         vs.signKeyPassword=PemPass
 
 ## Consejos varios
 
@@ -43,7 +46,7 @@ Esto es algo que sólo puede interesar a alguien que quiera configurar un servid
 
 Añadiendo en el lugar donde están los proveedores criptográficos una línea similar a 
 
-     security.provider.9=sun.security.pkcs11.SunPKCS11 /home/jj/pkcs11.cfg.
+     security.provider.9=sun.security.pkcs11.SunPKCS11 /var/local/pkcs11.cfg.
 
 2.- En pkcs11.cfg deberá haber algo similar a 
 
@@ -55,12 +58,7 @@ Comando para comprobar que está bien configurado el proveedor PKCS 11
 
      keytool -keystore NONE -storetype PKCS11 -list
 
-### Firma de aplicaciones con el dni electrónico
-Una vez configurado el proveedor de forma estática se podría firmar una aplicación ejecutando el comando:
 
-     jarsigner -keystore NONE -storetype PKCS11 -providerClass sun.security.pkcs11.SunPKCS11 -providerArg /home/jj/pkcs11.cfg AppletFirmaPdf.jar CertFirmaDigital
-
-Los applets firmados con este método no funcionan en el navegador Internet Explorer.
 ### Enlaces de interés
 [Comandos frecuentes OpenSSL](http://shib.kuleuven.be/docs/ssl_commands.shtml)
 
