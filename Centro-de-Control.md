@@ -19,24 +19,12 @@ El procedimiento queda legitimado al recibir confirmaciones firmadas con [firmas
 [Recibo de Voto](https://github.com/votingsystem/votingsystem/wiki/Recibo-de-Voto)
 
 [Consulta de Voto](https://github.com/votingsystem/votingsystem/wiki/Consulta-de-voto)
-## Instalación en el servidor Tomcat
-* [Configuración de la base de datos](https://github.com/votingsystem/votingsystem/wiki/Configuraci%C3%B3n-de-la-base-de-datos)
-* La aplicación utiliza [GWT 2.5.0](https://developers.google.com/web-toolkit/) para crear las interfaces de usuario, por eso necesita conocer el valor de la variable de entorno **GWT_HOME** que apunte al directorio en el que se encuentre el [SDK](http://code.google.com/p/google-web-toolkit/downloads/detail?name=gwt-2.5.0.zip&can=2&q=), p.e. /home/sinbad/dev/gwt-2.5.0 
-* Para generar la aplicación ejecutar desde el directorio en el que se haya realizado la copia del repositorio de código:
-
-          grails war
-Ese comando genera en el directorio  _target_ el archivo _war_ de la aplicación.
-
-* Descomprimir el archivo _war_ y modificar los parámetro necesarios en el archivo _WEB-INF\classes\app-config.properties_.
 
 ### Añadir administradores
 Para añadir un administrador al sistema hay que añadir al parámetro **SistemaVotacion.adminsDNI** del archivo _WEB-INF\classes\app-config.properties_ la lista de NIF de los adminsitradores separada por comas.
 
 ### Almacenes de Claves
 Para que el servidor pueda firmar los recibos se necesita seguir los pasos explicados en [Obtener Almacén de Claves](https://github.com/votingsystem/votingsystem/wiki/Almacenes-de-claves)
-
-### Despliegue en el servidor
-* Copiar en el directorio _webapps_ de [Tomcat](http://tomcat.apache.org/) el directorio descomprimido con las modificaciones partir del archivo _war_.
 
 ## Enlaces
 [Preguntas frecuentes](https://github.com/votingsystem/votingsystem/wiki/Preguntas-frecuentes)

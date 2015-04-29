@@ -1,6 +1,3 @@
-Para configurar una nueva base de datos hay que modificar el archivo [DataSource.groovy](https://github.com/votingsystem/votingsystem/blob/master/AccessControl/grails-app/conf/DataSource.groovy) según la [documentación de Grails](http://grails.org/doc/latest/guide/conf.html#dataSource) y construir la aplicación.
-
-
 ## Configuración de PostgreSQL
 
 [Instalar base de datos en Debian](http://wiki.debian.org/PostgreSql)
