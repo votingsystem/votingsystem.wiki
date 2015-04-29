@@ -5,7 +5,7 @@ El **Sistema de Votación** permite convocar elecciones y recoger votos garantiz
 El procedimiento queda legitimado al recibir confirmaciones firmadas con [firmas electrónicas reconocidas](https://github.com/votingsystem/votingsystem/wiki/Firma-electr%C3%B3nica-reconocida) creadas con el [DNI electrónico](http://www.dnielectronico.es/) del usuario. 
 
 Diagrama del sistema:
-![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)
+![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/VotingSystem.png)
 
 ## Garantías del sistema
 Mas seguro que el voto tradicional o por correo (es más fácil alterar una urna o una saca que los recibos firmados electrónicamente) y ofrece al votante la posibilidad de comprobar con todas las garantías que su voto figura en el resultado (con el voto tradicional nunca puedes tener la certeza total de que tu voto ha sido contabilizado).

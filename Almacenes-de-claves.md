@@ -8,18 +8,18 @@ El procedimiento necesario para obtener el **Almacén de Claves JKS** variará l
 
 1. Generar [CSR (Certificate Signing Request)](http://en.wikipedia.org/wiki/Certificate_signing_request). Instalar [OpenSSL](http://www.openssl.org/) y ejecutar desde una consola:
 
-           openssl req -out SistemaVotacion.csr -pubkey -new -keyout SistemaVotacion.key
-Ese comando generará los archivos **SistemaVotacion.key** (clave privada) y **SistemaVotacion.csr** (clave pública y csr)
+           openssl req -out VotingSystem.csr -pubkey -new -keyout VotingSystem.key
+Ese comando generará los archivos **VotingSystem.key** (clave privada) y **VotingSystem.csr** (clave pública y csr)
 2. Rellenar los formularios solicitados en la página web de la [Autoridad de Certificadora](http://es.wikipedia.org/wiki/Autoridad_de_certificaci%C3%B3n). En algún punto del procedimiento solicitarán el **CSR** generado en el paso 1.
 3. Una vez que la [Autoridad de Certificadora](http://es.wikipedia.org/wiki/Autoridad_de_certificaci%C3%B3n) haya hecho las comprobaciones pertinentes le proporcionará el **Certificado** , esto es, la clave pública firmada. Para seguir con el procedimiento:
-	* En el mismo directorio en que se tenga **SistemaVotacion.key**, crear un archivo, **cadenaCertificacion.pem** y concatenar el certificado firmado por la **Autoridad Certificadora** junto al resto de los certificados que conformen la cadena de certificación. El orden de los certificados en **cadenaCertificacion.pem** es importante, en la parte superior debe figurar el certificado de usuario y en último lugar el certificado raíz de la **Autoridad Certificadora**.
+	* En el mismo directorio en que se tenga **VotingSystem.key**, crear un archivo, **cadenaCertificacion.pem** y concatenar el certificado firmado por la **Autoridad Certificadora** junto al resto de los certificados que conformen la cadena de certificación. El orden de los certificados en **cadenaCertificacion.pem** es importante, en la parte superior debe figurar el certificado de usuario y en último lugar el certificado raíz de la **Autoridad Certificadora**.
 4. Generar un almacén de claves PKCS#12 añadiendo la **Clave Privada** y el archivo **cadenaCertificacion.pem**:
  
-        openssl pkcs12 -export -in cadenaCertificacion.pem -inkey SistemaVotacion.key -out KeyStore.p12 -name "ClavesSistemaVotacion"
+        openssl pkcs12 -export -in cadenaCertificacion.pem -inkey VotingSystem.key -out KeyStore.p12 -name "ClavesVotingSystem"
 
 5. Convertir el almacén de claves **PKCS#12** en almacén de claves **JKS**:
 
-            keytool -importkeystore -srckeystore KeyStore.p12 -destkeystore KeyStore.jks -srcstoretype PKCS12 -deststoretype JKS -srcstorepass passwordKey -deststorepass passwordKey -srcalias ClavesSistemaVotacion -destalias ClavesSistemaVotacion -srckeypass passwordKey -destkeypass passwordKey -noprompt
+            keytool -importkeystore -srckeystore KeyStore.p12 -destkeystore KeyStore.jks -srcstoretype PKCS12 -deststoretype JKS -srcstorepass passwordKey -deststorepass passwordKey -srcalias ClavesVotingSystem -destalias ClavesVotingSystem -srckeypass passwordKey -destkeypass passwordKey -noprompt
 
 6. Copiar en el directorio _src/main/resources_ el archivo **KeyStore.jks**.
 

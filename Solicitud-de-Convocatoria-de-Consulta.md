@@ -25,6 +25,6 @@ Una vez que el convocante rellena los datos solicitados por la [herramienta de p
     "fechaFin":"2011-03-26 00:00:00",
     "opciones":["Opción B","Opción A"],
     centroControl":{"nombre":"Primer CentroControl", "id":1,
-        "serverURL":"http://localhost:8081/SistemaVotacionCentroControl"},
+        "serverURL":"http://localhost:8081/VotingSystemCentroControl"},
     "etiquetas":["Etiqueta1"," Etiqueta2"]
     }

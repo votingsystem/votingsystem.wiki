@@ -6,7 +6,7 @@ Servidor encargado de:
 El **Centro de control** es uno de los actores que interviene en el **Sistema de Votación**, el otro es el [Control de acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter).
 
 Diagrama del sistema:
-![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/SistemaVotacion.png)
+![Diagrama del Sistema de Votación](https://lh5.googleusercontent.com/-BXr_vOpVMUA/Tp_RRkpDuHI/AAAAAAAAAF0/0qkLYJ1s5zc/s786/VotingSystem.png)
 	
 El **Sistema de Votación** permite convocar elecciones y recoger votos garantizando el anonimato de los usuarios. Hace posible el recuento de los resultados por terceros al facilitar el acceso a copias de respaldo que contienen los documentos generados en la votación. 
 
@@ -21,7 +21,7 @@ El procedimiento queda legitimado al recibir confirmaciones firmadas con [firmas
 [Consulta de Voto](https://github.com/votingsystem/votingsystem/wiki/Consulta-de-voto)
 
 ### Añadir administradores
-Para añadir un administrador al sistema hay que añadir al parámetro **SistemaVotacion.adminsDNI** del archivo _WEB-INF\classes\app-config.properties_ la lista de NIF de los adminsitradores separada por comas.
+Para añadir un administrador al sistema hay que añadir al parámetro **VotingSystem.adminsDNI** del archivo _WEB-INF\classes\app-config.properties_ la lista de NIF de los adminsitradores separada por comas.
 
 ### Almacenes de Claves
 Para que el servidor pueda firmar los recibos se necesita seguir los pasos explicados en [Obtener Almacén de Claves](https://github.com/votingsystem/votingsystem/wiki/Almacenes-de-claves)
