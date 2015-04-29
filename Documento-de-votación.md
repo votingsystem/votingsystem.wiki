@@ -4,4 +4,4 @@ Documento para la publicación de votaciones que consiste en un documento en for
 * El contenido descriptivo del asunto que se desea tratar.
 * Las opciones que se pueden elegir asociadas a unos identificadores.
 * Fecha comienzo y fin de recepción de votos.
-* Información del [Centro de Control](https://github.com/jgzornoza/SistemaVotacion) asociado a una determinada **votación**.
+* Información del [Centro de Control](https://github.com/votingsystem/votingsystem) asociado a una determinada **votación**.

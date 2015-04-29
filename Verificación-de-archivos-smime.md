@@ -12,7 +12,7 @@ Para verificar un archivo S/MIME firmado con el DNIe:
 Donde:
 
 * **archivoFirmado** es el archivo firmado que se desea verificar.
-* [ac_raiz_dnie.pem](https://github.com/downloads/jgzornoza/SistemaVotacionClientePublicacion/ac_raiz_dnie.pem) es el certificado raíz del DNI
+* [ac_raiz_dnie.pem](https://github.com/downloads/votingsystem/votingsystemClientePublicacion/ac_raiz_dnie.pem) es el certificado raíz del DNI
 
 ## Verificación con Thunderbird
 Una forma de verificar si la firma del mensaje es correcta consiste en abrir el archivo con el cliente de correo [Thunderbird](http://www.mozillamessaging.com/es-ES/thunderbird/ ). 

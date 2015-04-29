@@ -23,6 +23,6 @@ Los **recibos** pueden ser útiles para:
 contabilizado en el recuento definitivo la votación quedaría invalidada.
 
 ## ¿Qué quiere decir que los certificados son de un solo uso?
-Un **voto** es un documento firmado por un [Certificado de Voto](https://github.com/jgzornoza/SistemaVotacion/wiki/Certificado-de-voto), un [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) y un [Centro de Control](https://github.com/jgzornoza/SistemaVotacion/wiki/Centro-de-Control). 
+Un **voto** es un documento firmado por un [Certificado de Voto](https://github.com/votingsystem/votingsystem/wiki/Certificado-de-voto), un [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) y un [Centro de Control](https://github.com/votingsystem/votingsystem/wiki/Centro-de-Control). 
 
 Una vez que el **Control de Acceso** o el **Centro de Control** han validado un documento firmado por un **Certificado de Voto** concreto, ya no admiten mas documentos firmados con ese **certificado**.
