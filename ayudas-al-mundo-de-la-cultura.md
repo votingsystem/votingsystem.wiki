@@ -2,7 +2,7 @@ Todo el mundo esta de acuerdo que cuanto mas activo sea el mundo de la cultura l
 
 El problema de las ayudas políticas a la cultura es que con la mala sangre que hay en el ambiente cualquier euro que se emplee en cualquier cosa encontrará un 'opositor' que encuentre razones (justificadas o no) para lanzar feroces ataques a los beneficiarios de las ayudas.
 
-Todos conocemos grandes obras de grandes profesionales que por estar de alguna forma públicamente vinculados con alguna opción política han recibido ese tipo de ataques, es algo muy desagradable que no todo el mundo puede soportar.
+Todos conocemos grandes obras de grandes profesionales que por estar de alguna forma públicamente vinculados con alguna opción política han recibido ese tipo de ataques, es algo injusto y muy desagradable que no todo el mundo puede soportar.
 
 Las ayudas políticas a la cultura de cualquier gobierno siempre serán consideras arbitrarias y dignas de conflicto por cualquier oposición, es un camino que todo el mundo sabe repleto de trolls que no van a desaparecer de la noche a la mañana.
 
