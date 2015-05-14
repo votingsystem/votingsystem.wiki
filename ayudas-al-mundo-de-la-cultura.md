@@ -1,4 +1,5 @@
 Todo el mundo esta de acuerdo que cuanto mas activo sea el mundo de la cultura la sociedad estará mas viva, a todos nos conviene que ese sector funcione a plena máquina.
+
 El problema de las ayudas políticas a la cultura es que con la mala sangre que hay en el ambiente cualquier euro que se emplee en cualquier cosa encontrará un 'opositor' que encuentre razones (justificadas o no) para lanzar feroces ataques a los beneficiarios de las ayudas.
 
 Todos conocemos grandes obras de grandes profesionales que por estar de alguna forma públicamente vinculados con alguna opción política han recibido ese tipo de ataques, es algo muy desagradable que no todo el mundo puede soportar.
