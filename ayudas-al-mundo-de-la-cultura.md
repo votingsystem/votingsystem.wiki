@@ -8,7 +8,7 @@ Las ayudas políticas a la cultura de cualquier gobierno siempre serán consider
 
 Distribuir el presupuesto de cultura en monedas electrónicas entre los ciudadanos es una solución a ese problema. 
 * Garantiza el acceso a las personas sin recursos.
-* Garantiza una cultura libre de clienterismos en la que los autores no tienen porque tener miedo a expresar sus opiniones.
+* Garantiza una cultura libre de clienterismos en la que los autores no tienen por qué tener miedo a expresar sus opiniones.
 * Garantiza que las ayudas lleguen en plazos previsibles a los proyectos que la gente quiera de una manera irreprochable sin que nadie pueda acusar a nadie de compadreo o enchufismo. 
 * Garantiza terminar COMPLETAMENTE con el problema de piratería, de esta forma la piratería sería un canal mas de difusión (de calidad fácilmente mejorable) que trabajaría para la cultura.
 
