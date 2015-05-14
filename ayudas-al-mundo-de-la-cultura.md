@@ -6,7 +6,7 @@ Todos conocemos grandes obras de grandes profesionales que por estar de alguna f
 
 Las ayudas políticas a la cultura de cualquier gobierno siempre serán consideras arbitrarias y dignas de conflicto por cualquier oposición, es un camino que todo el mundo sabe repleto de trolls que no van a desaparecer de la noche a la mañana.
 
-Distribuir el presupuesto de cultura en monedas electrónicas entre los ciudadanos para que las empleen en proyectos expuestos a la manera '**goteo**' es una solución a ese problema que: 
+Distribuir el presupuesto de cultura en monedas electrónicas entre los ciudadanos para que las empleen en proyectos expuestos a la manera '**goteo**' es una solución que: 
 * Garantiza el acceso a las personas sin recursos.
 * Garantiza una cultura libre de clienterismos en la que los autores no tienen por qué tener miedo a expresar sus opiniones.
 * Garantiza que las ayudas lleguen de forma transparente en plazos previsibles a los proyectos que la gente quiera de una manera irreprochable sin que nadie pueda acusar a nadie de compadreo o enchufismo. 
