@@ -12,6 +12,6 @@ Distribuir el presupuesto de cultura en monedas electrónicas entre los ciudadan
 * Garantiza que las ayudas lleguen de forma transparente en plazos previsibles a los proyectos que la gente quiera de una manera irreprochable sin que nadie pueda acusar a nadie de compadreo o enchufismo. 
 * Garantiza terminar COMPLETAMENTE con el problema de piratería, de esta forma la piratería sería un canal mas de difusión (de calidad fácilmente mejorable) que trabajaría para la cultura.
 
-Una región conectada como Europa se puede permitir aplicar este tipo de soluciones a sus problemas. Merece la pena que haya gente trabajando a la manera '**github**' en ese tema porque con las monedas electrónicas se pueden solucionar de forma limpia y carente de conflictos esos y otros muchos problemas.
+Una región conectada como Europa se puede permitir aplicar este tipo de soluciones a sus problemas. Merece la pena que haya gente trabajando a la manera '**github**' en ese tema porque con las monedas electrónicas se pueden solucionar de forma limpia, barata, y carente de conflictos esos y otros muchos problemas.
 
 Ya sabes el tipo de cosas que tienes que pedir si quieres que los problemas se solucionen.
