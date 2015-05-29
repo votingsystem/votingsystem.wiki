@@ -1,11 +1,11 @@
 El principal problema del intercambio anónimo empleado simplemente la moneda serializada es que al terminar el intercambio tienes dos personas con la misma moneda y el receptor nunca puede tener la seguridad de que el pagador no consume el dinero antes que él. Este método de intercambio no debe usarse.
 
-### caso: comercio on-line que solicita pago para vender producto 
+### caso: sitio-web/comercio/máquina-expendedora que solicita pago por producto 
 _Condiciones previas:_ El usuario que desea comprar el producto debe estar autenticado en el sistema con su móvil.
 
 **Secuencia de operaciones:**
-- El comercio on-line muestra al usuario un código QR.
-- El usuario lee el código QR con su dispositivo móvil, la aplicación del móvil obtiene del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al pagador en caso de conflicto) 
+- Una vez acordado el precio, el punto de venta muestra en una pantalla con un código QR.
+- El usuario lee el código QR con su dispositivo móvil, la aplicación extrae del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al pagador en caso de conflicto) 
 
 ...
 
