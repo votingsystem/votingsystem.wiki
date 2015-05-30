@@ -21,7 +21,7 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 
 ## El pagador NO tiene acceso visual la pantalla del receptor
 **Secuencia de operaciones:**
-- La aplicación del usuario que quiere solicitar dinero envía un mensaje al usuario que debe realizar el pago.
+- El usuario que quiere solicitar dinero envía un mensaje al usuario que debe realizar el pago.
 - Si el usuario que debe realizar el pago está conforme la aplicación manda un mensaje al receptor con un hash (este hash permitirá identificar al pagador en caso de conflicto)
 
 ...
