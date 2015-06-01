@@ -1,3 +1,7 @@
+Este documento explica como realizar intercambios de moneda seguros mediante monedas electrónicas  garantizando el anonimato
+
+***
+
 El principal problema del intercambio anónimo empleado simplemente la moneda serializada es que al terminar el intercambio tienes dos personas con la misma moneda y el receptor nunca puede tener la seguridad de que el pagador no consume el dinero antes que él. Este método de intercambio no debe usarse.
 
 # caso: sitio-web/comercio/máquina-expendedora que solicita pago por producto 
@@ -23,5 +27,3 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 **Secuencia de operaciones:**
 - El usuario que quiere solicitar dinero envía un mensaje al usuario que debe realizar el pago.
 - Si el usuario que debe realizar el pago está conforme la aplicación manda un mensaje al receptor con un hash (este hash permitirá identificar al pagador en caso de conflicto)
-
-...
