@@ -1,4 +1,4 @@
-Este documento explica como realizar intercambios de moneda seguros mediante monedas electrónicas  garantizando el anonimato
+Este documento explica como realizar intercambios de moneda seguros mediante monedas electrónicas  garantizando el anonimato. Los protocolos de intercambio empleados están basados en estándares globálmente aceptados.
 
 ***
 
