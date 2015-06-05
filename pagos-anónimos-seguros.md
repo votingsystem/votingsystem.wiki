@@ -10,7 +10,7 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 **Secuencia de operaciones:**
 - Una vez acordado el precio, el **cobrador** muestra en una pantalla con un código QR.
 - El **pagador** lee el código QR con su dispositivo móvil, la aplicación extrae del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al pagador en caso de conflicto) 
-- El **cobrador** recibe el hash, y con el crea una solicitud de moneda que envía firmada al **pagador**
+- El **cobrador** recibe el hash y lo emplear en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
 - El **pagador** recibe con los datos del pago una **solicitud de moneda anónima firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
 - EL **servidor** recibirá la **solicitud anónima del cobrador** acompañada de los recibos firmados con los **certificados moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
 - EL **pagador** envía el certificado moneda firmado por el servidor al pagador.
