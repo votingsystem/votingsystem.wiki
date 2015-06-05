@@ -31,7 +31,7 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 - El **cobrador** recibe el hash y lo emplea en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
 - El **pagador** recibe con los datos del pago la **solicitud de certificado-moneda firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
 - El **servidor** recibe la **solicitud de certificado-moneda** acompañada de los recibos firmados con los **certificados-moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
-- El **pagador** envía el **certificado-moneda firmado** por el servidor al pagador.
+- El **pagador** envía el **certificado-moneda firmado** por el servidor al **cobrador**.
 
 **Notas**
 - Una vez hecho el pago tanto la identidad del **cobrador** como como la del **pagador** permanecen anónimas.
