@@ -41,3 +41,4 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 - El sistema es completamente auditable, con lo que queda demostrado que es **posible mover con todas las garantías dinero electrónico de forma anónima**. 
 
 ## Vota con tu monedero electrónico
+Ya sabes lo que tienes que pedir para que el dinero público se gaste en proyectos útiles
