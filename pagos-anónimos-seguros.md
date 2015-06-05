@@ -2,7 +2,7 @@ Este documento explica como realizar intercambios de **moneda electrónica (cert
 
 ***
 
-El principal problema del intercambio anónimo empleado simplemente la moneda serializada es que al terminar el intercambio tienes dos personas con la misma moneda y el **cobrador** nunca puede tener la seguridad de que el **pagador** no consume el dinero antes que él. Este método de intercambio sólo debe usarse en escenarios complétamente controlados.
+El principal problema del intercambio anónimo empleado simplemente la moneda serializada es que al terminar el intercambio tienes dos personas con la misma moneda y el **cobrador** nunca puede tener la seguridad de que el **pagador** no consume el dinero antes que él. Este método de intercambio sólo puede ser útil en escenarios complétamente controlados.
 
 ## caso: sitio-web/comercio/máquina-expendedora que solicita pago por producto 
 _Condiciones previas:_ El usuario que desea comprar el producto debe estar autenticado en el sistema con su móvil.
