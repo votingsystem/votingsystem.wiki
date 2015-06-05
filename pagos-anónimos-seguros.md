@@ -29,15 +29,15 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 
 ## <a name="hashSended"></a> Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
 - El **cobrador** recibe el hash y lo emplea en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
-- El **pagador** recibe con los datos del pago la **solicitud de certificado-moneda firmada por el cobrador**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
-- El **servidor** recibe la **solicitud de certificado-moneda** acompañada de los recibos firmados con los **certificados-moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
-- El **pagador** envía el **certificado-moneda firmado** por el servidor al **cobrador**.
+- El **pagador** recibe con los datos del pago la **solicitud de certificado-moneda firmada por el cobrador**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al **servidor de certificados-moneda**.
+- El **servidor de certificados-moneda** recibe la **solicitud de certificado-moneda** acompañada de los recibos firmados con los **certificados-moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
+- El **pagador** envía el **certificado-moneda firmado** por el **servidor de certificados-moneda** al **cobrador**.
 
 **Notas**
 - Una vez hecho el pago tanto la identidad del **cobrador** como como la del **pagador** permanecen anónimas.
 - Al estar la **clave privada del certificado-moneda** sólo en manos del **cobrador** se evita el riesgo que se presenta en los intercambios de moneda serializada.
 - En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la **solicitud de certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) junto al par hash/origen-hash con el que se generó la solicitud. 
-- Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible en el servidor mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
+- Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible en el **servidor de certificados-moneda** mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
 - El sistema es completamente auditable, con lo que queda demostrado que es **posible mover con todas las garantías dinero electrónico de forma anónima**. 
 
 ## Vota con tu monedero electrónico
