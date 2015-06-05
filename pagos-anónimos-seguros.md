@@ -1,4 +1,4 @@
-Este documento explica como realizar intercambios de **moneda electrónica (certificados-moneda)** de forma **segura** y **anónima**. Los protocolos de intercambio empleados están basados en estándares globálmente aceptados, lo que permite crear implementaciones capaces de entenderdese utilizando el framework más apropiados para cada situación
+Este documento explica como realizar intercambios de **moneda electrónica (certificados-moneda)** de forma **segura** y **anónima**. Los protocolos de intercambio empleados están basados en estándares globálmente aceptados, lo que permite crear implementaciones capaces de entenderdese utilizando el framework más apropiado para cada situación
 
 ***
 
