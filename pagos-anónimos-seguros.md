@@ -13,11 +13,11 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 - El **cobrador** recibe el hash y lo emplear en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
 - El **pagador** recibe con los datos del pago una **solicitud de moneda anónima firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
 - EL **servidor** recibirá la **solicitud anónima del cobrador** acompañada de los recibos firmados con los **certificados moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
-- EL **pagador** envía el certificado moneda firmado por el servidor al pagador.
+- EL **pagador** envía el **certificado-moneda firmado** por el servidor al pagador.
 
 **Notas**
 - Una vez hecho el pago tanto la identidad del **cobrador** como como la del **pagador** permanecen anónimas.
-- En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la solicitud de **certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) y el hash con el que se generó la misma. 
+- En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la solicitud de **certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) junto al par hash/origen-hash con el que se generó la solicitud. 
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
    
 
