@@ -10,7 +10,7 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 **Secuencia de operaciones:**
 - Una vez acordado el precio, el **cobrador** muestra en una pantalla con un código QR.
 - El **pagador** lee el código QR con su dispositivo móvil, la aplicación extrae del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al pagador en caso de conflicto) 
-- _ir a secuencia de operaciones una vez que el cobrador recibe el hash del pagador_
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
    
 # caso: usuario que solicita pago a otro usuario
 _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sistema con su móvil (aunque los usuarios están autenticados el intercambio de datos entre ellos es absolutamente privado).
@@ -19,15 +19,15 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 **Secuencia de operaciones:**
 - El usuario receptor rellena el formulario que genera un código QR en la pantalla de su móvil
 - Si el usuario que debe realizar el pago está conforme lee con su móvil el código QR y su aplicación envía un mensaje al receptor con un hash (este hash permitirá identificar al pagador en caso de conflicto)
-- _ir a secuencia de operaciones una vez que el cobrador recibe el hash del pagador_
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
 
 ## El pagador NO tiene acceso visual la pantalla del receptor
 **Secuencia de operaciones:**
 - El usuario que quiere solicitar dinero envía un mensaje al usuario que debe realizar el pago.
 - Si el usuario que debe realizar el pago está conforme la aplicación manda un mensaje al receptor con un hash (este hash permitirá identificar al pagador en caso de conflicto)
-- _ir a secuencia de operaciones una vez que el cobrador recibe el hash del pagador_
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
 
-# Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
+# <a name="hashSended"></a> Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
 - El **cobrador** recibe el hash y lo emplear en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
 - El **pagador** recibe con los datos del pago una **solicitud de moneda anónima firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
 - EL **servidor** recibirá la **solicitud anónima del cobrador** acompañada de los recibos firmados con los **certificados moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
