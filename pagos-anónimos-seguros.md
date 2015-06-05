@@ -41,5 +41,5 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 - El sistema es completamente auditable, con lo que queda demostrado que es **posible mover con todas las garantías dinero electrónico de forma anónima**. 
 
 ## Vota con tu monedero electrónico
-Con las monedas electrónicas es posible añadir a la moneda tradicional nuevas funcionalidades. Se pueden añadir etiquetas para que sólo puedan emplearse en servicios asociados a esas etiquetas y fechas de caducidad para que se consuman en los plazos que se estimen convenientes. Eso puede ayudar a convertir la economía en una ciencia de precisión milimétrica.
+Con los **certificados-moneda** es posible añadir a la moneda tradicional nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan emplearse en servicios asociados a esas etiquetas y **fechas de caducidad** para que se consuman en los plazos que se estimen convenientes. Eso puede ayudar a convertir la economía en una ciencia de precisión milimétrica.
 Ya sabes lo que tienes que pedir para que el dinero público se gaste en proyectos útiles.
