@@ -39,3 +39,5 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 - En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la **solicitud de certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) junto al par hash/origen-hash con el que se generó la solicitud. 
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible en el servidor mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
 - El sistema es completamente auditable, con lo que queda demostrado que es **posible mover con todas las garantías dinero electrónico de forma anónima**. 
+
+## Vota con tu monedero electrónico
