@@ -17,6 +17,7 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 
 **Notas**
 - Una vez hecho el pago tanto la identidad del **cobrador** como como la del **pagador** permanecen anónimas.
+- Al estar la clave privada del certificado sólo en manos del cobrador evita el riesgo que se presenta en los intercambios de moneda serializada.
 - En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la solicitud de **certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) junto al par hash/origen-hash con el que se generó la solicitud. 
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
 - El sistema es completamente auditable, con lo que queda demostrado que es posible mover con todas las garantías dinero electrónico de forma anónima. 
