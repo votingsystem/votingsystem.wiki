@@ -18,13 +18,13 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 ### El pagador tiene acceso visual la pantalla del cobrador
 **Secuencia de operaciones:**
 - El **cobrador** rellena el formulario que genera un código QR en la pantalla de su móvil
-- Si **pagador** está conforme lee con su móvil el código QR y su aplicación envía un mensaje al **cobrador** con un hash (este hash permitirá identificar al **pagador** en caso de conflicto)
+- Si **pagador** está conforme lee con su móvil el código QR y su aplicación envía un mensaje al **cobrador** con un hash (este hash permitirá identificar al **cobrador** en caso de conflicto)
 - [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
 
 ### El pagador NO tiene acceso visual la pantalla del cobrador
 **Secuencia de operaciones:**
 - El **cobrador** envía un mensaje al **pagador**.
-- Si **pagador** está conforme la aplicación manda un mensaje al **cobrador** con un hash (este hash permitirá identificar al pagador en caso de conflicto)
+- Si **pagador** está conforme la aplicación manda un mensaje al **cobrador** con un hash (este hash permitirá identificar al cobrador en caso de conflicto)
 - [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
 
 ## <a name="hashSended"></a> Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
