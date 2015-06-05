@@ -9,7 +9,7 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 
 **Secuencia de operaciones:**
 - Una vez acordado el precio, el **cobrador** muestra en una pantalla con un código QR.
-- El **pagador** lee el código QR con su dispositivo móvil, la aplicación extrae del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al pagador en caso de conflicto) 
+- El **pagador** lee el código QR con su dispositivo móvil, la aplicación extrae del código QR una URL a la que accederá enviando un hash (este hash permitirá identificar al **cobrador** en caso de conflicto) 
 - [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
    
 ## caso: usuario que solicita pago a otro usuario
