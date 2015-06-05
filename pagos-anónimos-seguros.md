@@ -29,7 +29,7 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 
 # <a name="hashSended"></a> Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
 - El **cobrador** recibe el hash y lo emplear en la creación de una **solicitud de certificado-moneda** que envía firmada al **pagador**
-- El **pagador** recibe con los datos del pago una **solicitud de moneda anónima firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
+- El **pagador** recibe con los datos del pago la ***solicitud de certificado-moneda firmada**, si decide pagar utilizando el mecanismo complétamente anónimo, enviará esa solicitud (sin la firma del cobrador) al servidor.
 - EL **servidor** recibirá la **solicitud anónima del cobrador** acompañada de los recibos firmados con los **certificados moneda del pagador**, si todo es correcto firmará la solicitud y la enviará al **pagador**
 - EL **pagador** envía el **certificado-moneda firmado** por el servidor al pagador.
 
