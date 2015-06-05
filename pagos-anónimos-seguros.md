@@ -17,7 +17,7 @@ _Condiciones previas:_ El usuario que desea comprar el producto debe estar auten
 
 **Notas**
 - Una vez hecho el pago tanto la identidad del **cobrador** como como la del **pagador** permanecen anónimas.
-- En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la solicitud de certificado-moneda firmada que identifica al **pagador** junto al hash con el que se generó la misma. 
+- En caso de conflicto el **pagador** podrá demostrar que realizó el pago al disponer de la solicitud de **certificado-moneda** firmada que identifica al **pagador** (y que nunca envía al servidor) y el hash con el que se generó la misma. 
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
    
 
