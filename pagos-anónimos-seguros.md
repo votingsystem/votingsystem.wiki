@@ -40,6 +40,5 @@ _Condiciones previas:_ Los dos usuarios tienen que estar autenticados en el sist
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el certificado-moneda al **cobrador**, el certificado-moneda siempre estará públicamente accesible en el **servidor de certificados-moneda** mediante el hash, con lo que  el cobrador nunca podrá alegar que no recibió el pago (la aplicación de pago incorporará mecanismos que harán las comprobaciones de forma transparente al usuario).
 - El sistema es completamente auditable, con lo que queda demostrado que es **posible mover con todas las garantías dinero electrónico de forma anónima**. 
 
-## Vota con tu monedero electrónico
-Con los **certificados-moneda** es posible añadir a la moneda tradicional nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan emplearse en servicios asociados a esas etiquetas y **fechas de caducidad** para que se consuman en los plazos que se estimen convenientes. Eso puede ayudar a convertir la economía en una ciencia de precisión milimétrica.
-Ya sabes lo que tienes que pedir para que el dinero público se gaste en proyectos útiles.
+## certificados-moneda
+Con los **certificados-moneda** es posible añadir a la moneda tradicional nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan emplearse en servicios asociados a esas etiquetas y **fechas de caducidad** para que se consuman en los plazos que se estimen convenientes. Eso puede ayudar a convertir la economía en una ciencia de precisión milimétrica..
