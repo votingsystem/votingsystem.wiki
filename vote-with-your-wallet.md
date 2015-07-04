@@ -3,7 +3,7 @@ _Ningún hombre es lo bastante bueno para gobernar a otro sin su consentimiento.
 
 El sistema de votación aplicado a la política no impone ningún cambio sobre el modelo actual, permite que el que se sienta más cómodo con una democracia representativa pueda seguir con ese modelo, y sólo si lo desea, puede:
 * Participar en las decisiones cuando no esté de acuerdo con lo que su representante defiende
-* Cambiar de representante cuando lo desee.
+* Cambiar de representante sin tener que esperar a las próximas elecciones.
 
 ##Inteligencia artificial
 #### ¿Cómo conseguir que haya trabajo cuando con la automatización y la inteligencia artificial se consigue hacer muchos trabajos mejor que lo que es capaz de hacer la mano humana? 
