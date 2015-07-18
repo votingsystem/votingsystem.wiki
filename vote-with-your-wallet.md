@@ -11,6 +11,6 @@ La solución es fácil, fomentando la participación mediante la transparencia e
 
 La mejor forma de garantizar y aumentar los servicios públicos básicos es automatizándolos hasta donde se pueda, mediante programas publicados en repositorios públicos, para que siempre estén ahí sirviendo a los ciudadanos y dependan lo menos posible de la voluntad de ninguna persona.
 
-El trabajo del futuro consiste en hacer que las máquinas hagan todo el trabajo posible, automatizar todo lo que se pueda automatizar,  definir los puntos en los que haya conflictos de intereses creando mecanismos de toma de decisión transparentes, informarte de los temas que mas te interesen y participar en las decisiones de forma anónima a través del móvil.
+El trabajo del futuro consiste en hacer que las máquinas hagan todo el trabajo posible, automatizar todo lo que se pueda automatizar,  definir los puntos en los que haya conflictos de intereses creando mecanismos de toma de decisión transparentes, informarte de los temas que mas te interesen y participar en las decisiones de forma anónima a través del móvil. Ni un solo parado.
 
 
