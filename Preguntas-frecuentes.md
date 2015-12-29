@@ -1,9 +1,8 @@
 ## ¿Para qué puede ser útil?
-* Recogida de firmas legalmente reconocidas a través de Internet. La aplicación es capaz de crear documentos PDF firmados con el [DNI electrónico](http://www.dnielectronico.es/) y tramitar el envío a través de Internet.
-* Permitir el voto remoto con resultados auditables por todo el mundo en el mismo momento en el que finaliza el plazo de recepción de los votos.
+* Permitir el voto remoto con resultados auditables.
 * Un mecanismo adicional de participación en elecciones similar al voto por correo.
 * Facilitar la participación en la elección de los candidatos de los partidos políticos mediante listas electorales abiertas.
-* Permitir votar a los accionistas minoritarios de las empresas que no se pueden desplazar a las juntas de accionistas.
+* Permitir votar a los accionistas minoritarios que no se pueden desplazar a las juntas de accionistas.
 * [Proponer normas en la UE](http://www.rtve.es/noticias/20100331/millon-ciudadanos-podra-proponer-normas-ue-pero-bruselas-tendra-ultima-palabra/326098.shtml ) reduciendo los trámites burocráticos.
 * Abrir la participación en procesos de toma de decisión.
 
@@ -18,11 +17,11 @@ Se ahorra en:
 ## ¿Para qué sirve guardar un recibo de voto?
 Los **recibos** pueden ser útiles para:
 
-* Poder anular el voto asociado al mismo en los plazos en que la votación está admitiendo solicitudes.
-* Cerciorarse que aparece en el recuento definitivo. Si apareciese un usuario con un voto válido no
+* Poder anular el voto asociado mientras la votación siga abierta.
+* Cerciorarse que aparece en el recuento definitivo. Si apareciese un usuario con un voto válido que no ha sido
 contabilizado en el recuento definitivo la votación quedaría invalidada.
 
 ## ¿Qué quiere decir que los certificados son de un solo uso?
-Un **voto** es un documento firmado por un [Certificado de Voto](https://github.com/votingsystem/votingsystem/wiki/Certificado-de-voto), un [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter) y un [Centro de Control](https://github.com/votingsystem/votingsystem/wiki/Centro-de-Control). 
+Un **voto** es un documento firmado por un [Certificado de Voto](https://github.com/votingsystem/votingsystem/wiki/Certificado-de-voto), un [Control de Acceso](https://github.com/votingsystem/votingsystem/tree/master/AccessControl) y un [Centro de Control](https://github.com/votingsystem/votingsystem/tree/master/ControlCenter).
 
-Una vez que el **Control de Acceso** o el **Centro de Control** han validado un documento firmado por un **Certificado de Voto** concreto, ya no admiten mas documentos firmados con ese **certificado**.
+Una vez que el **Control de Acceso** o el **Centro de Control** han validado un documento firmado por un **Certificado de Voto**, ya no admiten mas documentos firmados con el mismo.
