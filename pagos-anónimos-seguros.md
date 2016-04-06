@@ -42,7 +42,7 @@ con un hash (en caso de conflicto este hash permitirá al **pagador**
 demostrar que ha hecho el pago
 - [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
 
-### Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
+### <a name="hashSended"></a>Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
 - El **cobrador** recibe el hash y lo emplea en la creación de una **solicitud de certificado-moneda** 
 que envía firmada al **pagador**.
 - El **pagador** recibe con los datos del pago la **solicitud de certificado-moneda firmada por el cobrador**, 
