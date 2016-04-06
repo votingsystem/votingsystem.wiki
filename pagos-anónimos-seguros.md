@@ -21,7 +21,7 @@ Este método de intercambio sólo puede ser útil en escenarios **complétamente
 - El **pagador** lee el código QR con su dispositivo móvil, la aplicación extrae 
 del código QR los datos de conexión con el pagador y le envía un hash (
 en caso de conflicto este hash permitirá al **pagador** demostrar que ha hecho el pago) 
-- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#secuencia-de-operaciones-una-vez-que-el-cobrador-recibe-el-hash-del-pagador)
    
 ### caso: usuario que solicita pago a otro usuario
 
@@ -32,7 +32,7 @@ pantalla de su móvil
 - Si **pagador** está conforme lee con su móvil el código QR y su aplicación 
 envía un mensaje al **cobrador** con un hash (en caso de conflicto este 
 hash permitirá al **pagador** demostrar que ha hecho el pago)
-- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#secuencia-de-operaciones-una-vez-que-el-cobrador-recibe-el-hash-del-pagador)
 
 #### El pagador NO tiene acceso visual la pantalla del cobrador
 **Secuencia de operaciones:**
@@ -40,9 +40,9 @@ hash permitirá al **pagador** demostrar que ha hecho el pago)
 - Si **pagador** está conforme la aplicación manda un mensaje al **cobrador** 
 con un hash (en caso de conflicto este hash permitirá al **pagador** 
 demostrar que ha hecho el pago
-- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#hashSended)
+- [secuencia de operaciones una vez que el cobrador recibe el hash del pagador](#secuencia-de-operaciones-una-vez-que-el-cobrador-recibe-el-hash-del-pagador)
 
-### <a name="hashSended"></a>Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
+### Secuencia de operaciones una vez que el cobrador recibe el hash del pagador
 - El **cobrador** recibe el hash y lo emplea en la creación de una **solicitud de certificado-moneda** 
 que envía firmada al **pagador**.
 - El **pagador** recibe con los datos del pago la **solicitud de certificado-moneda firmada por el cobrador**, 
