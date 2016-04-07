@@ -11,8 +11,8 @@ nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan
 
 El principal problema del intercambio anónimo usando moneda serializada 
 es que al final tienes dos personas con la misma moneda y el **cobrador** 
-nunca puede estar seguro de que el **pagador** no consume antes esa moneda. 
-Este método de intercambio sólo puede ser útil en escenarios **complétamente controlados**.
+nunca puede estar seguro de que el **pagador** no consume antes esa moneda
+(el manejo de moneda serializada sólo puede ser útil en escenarios **complétamente controlados**).
 
 ### caso: sitio-web/comercio/máquina-expendedora que solicita pago por producto 
 
