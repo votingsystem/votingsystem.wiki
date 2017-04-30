@@ -58,7 +58,7 @@ el pagador no puede consumir esa moneda, se evita el riesgo que se presenta
 en los intercambios de moneda serializada.
 - En caso de conflicto el **pagador** podrá demostrar que realizó el pago 
 al disponer de la **solicitud de certificado-moneda** firmada por el 
-**cobrador** (y que nunca envía al servidor) junto al par hash/origen-hash 
+**cobrador** (y que nunca envía al servidor) junto al par hash-de-revocación/origen-hash-de-revocación 
 de los certificados-moneda con los que se ha hecho el pagos. 
 - Una vez se haya realizado el pago, aunque el **pagador** no envíe el 
 certificado-moneda al **cobrador**, el certificado-moneda siempre estará 
