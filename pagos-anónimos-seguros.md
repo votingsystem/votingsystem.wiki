@@ -4,8 +4,7 @@ de forma **segura** y **anónima**.
 Con la **moneda electrónica (certificados-moneda)** es posible añadir a la moneda tradicional 
 nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan
  emplearse en servicios asociados a esas etiquetas y **fechas de caducidad** 
- para que se consuman en plazos controlados. Eso puede 
- ayudar a convertir la economía en una ciencia de precisión milimétrica.
+ para que se consuman en plazos controlados. 
 
 ***
 
