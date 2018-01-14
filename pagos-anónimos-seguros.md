@@ -7,6 +7,7 @@ nuevas funcionalidades. Se pueden añadir **etiquetas** para que sólo puedan
  para que se consuman en plazos controlados. 
 
 ***
+https://github.com/votingsystem/votingsystem/wiki/Licencia
 
 El principal problema del intercambio anónimo usando moneda serializada 
 es que al final tienes dos personas con la misma moneda y el **cobrador** 
@@ -64,3 +65,6 @@ certificado-moneda al **cobrador**, el certificado-moneda siempre estará
 públicamente accesible en el **servidor de certificados-moneda**, el cobrador 
 nunca podrá alegar que no recibió el pago (la aplicación de pago incorpora 
 mecanismos que harán las comprobaciones de forma transparente al usuario).
+
+***
+[Licencia](https://github.com/votingsystem/votingsystem/wiki/Licencia)
