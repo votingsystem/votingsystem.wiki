@@ -22,22 +22,22 @@ Una vez modificados los ficheros de configuración se pueden cargar los cambios 
           # su postgres
           > createuser -P userVS
 
-          > createdb AccessControl
-          > psql AccessControl
-          AccessControl=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
-          AccessControl=# \q
+          > createdb currency-server
+          > psql currency-server
+          currency-server=# ALTER ROLE "userVS" WITH PASSWORD 'userVS';
+          currency-server=# \q
 
-          > createdb ControlCenter
-          > psql ControlCenter
-          ControlCenter=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
-          ControlCenter=# \q
+          > createdb timestamp-server
+          > psql timestamp-server
+          timestamp-server=# ALTER ROLE "userVS" WITH PASSWORD 'userVS';
+          timestamp-server=# \q
 
-          > createdb TimeStampServer
-          > psql TimeStampServer
-          TimeStampServer=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
-          TimeStampServer=# \q
+          > createdb voting-idprovider
+          > psql voting-idprovider
+          voting-idprovider=# ALTER ROLE "userVS" WITH PASSWORD 'userVS';
+          voting-idprovider=# \q
 
-          > createdb CurrencyServer
-          > psql CurrencyServer
-          CurrencyServer=# ALTER ROLE userVS WITH PASSWORD 'userVS' \g
-          CurrencyServer=# \q
+          > createdb voting-service
+          > psql voting-service
+          voting-service=# ALTER ROLE "userVS" WITH PASSWORD 'userVS';
+          voting-service=# \q
